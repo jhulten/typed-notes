@@ -1,0 +1,39 @@
+{
+  "name": "@jhulten/typed-notes",
+  "version": "0.1.0",
+  "description": "CLI flesher and template autobuilder for mdbase-typed Obsidian vaults",
+  "type": "module",
+  "bin": {
+    "typed-notes": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "obsidian",
+    "mdbase",
+    "markdown",
+    "typed-notes"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@callumalpass/mdbase": "0.2.2",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "eslint-plugin-n": "^17.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}
